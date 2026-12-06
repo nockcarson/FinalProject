@@ -41,14 +41,18 @@ body {
   background-color: #1B3C53;
 }
 
-/* ---------- Content area ---------- */
+#nav a.current {
+  border-bottom: 3px solid #D2C1B6;
+}
+
+/* ---------- Content area (centered in the browser window) ---------- */
 #content {
-  width: 900px;
+  width: 820px;
   margin: 25px auto;
   padding: 25px 40px;
   background-color: #FFFFFF;
   border: 3px solid #D2C1B6;
-  overflow: auto;   /* keeps floated items inside the box */
+  overflow: auto;
 }
 
 #content h2 {
@@ -69,4 +73,150 @@ body {
 
 #footer p {
   margin: 0;
+}
+
+/* ---------- Home page ---------- */
+.home-photo {
+  float: left;
+  width: 300px;
+  margin: 0 30px 15px 0;
+  border: 2px solid #456882;
+}
+
+.home-text {
+  margin-left: 330px;
+}
+
+.home-text h3 {
+  margin-top: 0;
+}
+
+.explore {
+  clear: both;
+  padding-top: 20px;
+}
+
+.explore-box {
+  display: inline-block;
+  width: 185px;
+  margin-right: 14px;
+  padding: 25px 0;
+  background-color: #456882;
+  color: #F9F3EF;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.explore-box:hover {
+  background-color: #1B3C53;
+}
+
+/* ---------- About Me page ---------- */
+.story-title {
+  text-align: center;
+  font-style: italic;
+}
+
+.img-right {
+  float: right;
+  width: 280px;
+  margin: 5px 0 15px 25px;
+  border: 2px solid #456882;
+}
+
+.img-left {
+  float: left;
+  width: 280px;
+  margin: 5px 25px 15px 0;
+  border: 2px solid #456882;
+}
+
+.img-center {
+  clear: both;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.img-center img {
+  width: 400px;
+  border: 2px solid #456882;
+}
+
+/* ---------- Interests page ---------- */
+.interest-section {
+  margin-bottom: 25px;
+  padding: 10px 20px;
+  background-color: #F9F3EF;
+  border-left: 6px solid #456882;
+}
+
+.interest-section h3 {
+  margin: 5px 0;
+}
+
+/* ---------- Resume page (divs formatted like a table) ---------- */
+#resume {
+  border: 2px solid #D2C1B6;
+}
+
+.resume-row {
+  overflow: auto;
+  border-bottom: 1px solid #D2C1B6;
+}
+
+.resume-left {
+  float: left;
+  width: 180px;
+  padding: 15px;
+  font-weight: bold;
+  background-color: #F9F3EF;
+}
+
+.resume-right {
+  margin-left: 210px;
+  padding: 15px;
+}
+
+.resume-right h4,
+.resume-right p {
+  margin: 0 0 5px 0;
+}
+
+.resume-right ul {
+  margin: 0;
+}
+
+#resume-image {
+  margin-top: 30px;
+  text-align: center;
+}
+
+#resume-image img {
+  width: 100%;
+  max-width: 595px;   /* A4 proportions, about 595 x 842 */
+  border: 2px solid #D2C1B6;
+}
+
+/* ---------- Photos page ---------- */
+#photo-grid {
+  text-align: center;
+}
+
+.photo-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 370px;
+  margin: 10px;
+}
+
+.photo-box img {
+  width: 370px;
+  height: 280px;
+  border: 2px solid #456882;
+}
+
+.photo-box p {
+  margin: 5px 0 0 0;
+  font-style: italic;
 }
