@@ -45,7 +45,7 @@ body {
   border-bottom: 3px solid #D2C1B6;
 }
 
-/* ---------- Content area (centered in the browser window) ---------- */
+/* ---------- Content area ---------- */
 #content {
   width: 820px;
   margin: 25px auto;
@@ -155,7 +155,7 @@ body {
   margin: 5px 0;
 }
 
-/* ---------- Resume page (divs formatted like a table) ---------- */
+/* ---------- Resume page ---------- */
 #resume {
   border: 2px solid #D2C1B6;
 }
@@ -194,7 +194,7 @@ body {
 
 #resume-image img {
   width: 100%;
-  max-width: 595px;   /* A4 proportions, about 595 x 842 */
+  max-width: 595px;
   border: 2px solid #D2C1B6;
 }
 
