@@ -211,8 +211,8 @@ body {
 }
 
 .photo-box img {
-  width: 370px;
-  height: 280px;
+  max-width: 370px;
+  max-height: 450px;
   border: 2px solid #456882;
 }
 
